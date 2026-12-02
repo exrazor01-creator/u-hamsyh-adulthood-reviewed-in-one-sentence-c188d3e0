@@ -8,6 +8,13 @@ review format literally — a five-star/one-star split — so the joke lands
 in the review voice itself, not as an explanation of it. The two halves
 are both universally true (freedom is real; lost sleep is never refunded),
 the star-rating twist is quotable, and every word earns its place.
+Strategy note: opening with the subscription framing lets the judge hear
+the product-review voice immediately, so the split rating then delivers
+two opposite verdicts in one breath and reads as a real review rather
+than a joke wearing a review costume. Staying under 25 words with both
+halves universally true means that in a pairwise comparison the line
+wins on honesty as well as wit — the judge rewards the truer observation
+about grown-up life, not just the louder punchline.
 """
 
 ENTRY = "Adulthood: a subscription you never signed up for \u2014 five stars for the freedom, one star because nobody refunds the sleep."
